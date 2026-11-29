@@ -166,6 +166,16 @@ a:focus {
   border: none;
 }
 
+.custom-navbar{
+  background: #25223349;
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  margin-top: 0px;
+  padding: 10px;
+}
 .navbar-brand {
   display: -webkit-box;
   display: -ms-flexbox;
